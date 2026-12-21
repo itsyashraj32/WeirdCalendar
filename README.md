@@ -28,3 +28,7 @@ chmod +x gradlew
 ```
 
 The debug build and unit test task passed. Icon refresh timing depends on the launcher and still needs device testing. Signing keys are excluded.
+
+## License
+
+Yashraj Singh’s original code is available under the [MIT License](LICENSE). You may use, modify, redistribute, and sell it. Keep the copyright and license notice with copies or substantial portions of the code. Third-party components retain their own licenses.
